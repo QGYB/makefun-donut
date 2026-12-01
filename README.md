@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/QGYB/makefun-donut/rank.svg)](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
 [![reward](https://make.fun/badge/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/QGYB/makefun-donut/reward.svg)](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
 
-One complete donut recipe for 1 kg of high-protein flour: exact gram amounts, kneading/proofing/frying steps with times and temperatures, two topping variations, and three fail-proof tips. The program writes the recipe to the output entry.txt (961 characters, inside the 1–1000 gate).
+“Vanilla Velvet & Cinnamon Crunch Donuts” uses 1 kg of high-protein bread flour for a crackly shell and pillowy crumb. The recipe gives exact amounts, timed steps, a vanilla glaze or cinnamon sugar finish, and three tips for checking the dough, judging the final proof, and keeping the oil hot. The program writes the 986-character recipe to `entry.txt`.
 
 ## Run it
 
