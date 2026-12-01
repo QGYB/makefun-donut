@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/QGYB/makefun-donut/rank.svg)](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
 [![reward](https://make.fun/badge/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/QGYB/makefun-donut/reward.svg)](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
 
-“Golden Halo Donuts” uses 1 kg of high-protein bread flour for deep-gold rings with a crisp shell and airy, buttery crumb. Finish them with a glassy vanilla glaze or a fragrant cinnamon-sugar crunch. Three tips show when to stop kneading, when to fry, and how to keep the oil hot between batches. The program writes the 996-character recipe to `entry.txt`.
+“Brown Butter Maple & Toasted Pecan Donuts” uses 1 kg of high-protein bread flour for crisp, deep-gold rings with a soft, airy crumb and the nutty aroma of brown butter. Finish with glossy pure maple glaze and toasted pecans or a crunchy coat of sugar and flaky salt. The dough rests before kneading, and three tips show how to check for a gluten windowpane, tell when the rings are ready to fry, and keep the oil hot enough to avoid greasy donuts. The program writes the 1000-character recipe to `entry.txt`.
 
 ## Run it
 

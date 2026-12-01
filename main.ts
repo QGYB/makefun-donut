@@ -1,12 +1,12 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const recipe = `Golden Halo Donuts
-1. Mix 1000 g high-protein bread flour, 500 g milk and 3 eggs (about 150 g out of shell). Cover and rest 20 min at 22°C.
-2. Add 12 g instant yeast, 110 g sugar and 17 g fine salt. Knead 5 min, then knead in 80 g soft unsalted butter bit by bit. Knead 8–12 min more. Tip: Stop when a scrap stretches to a thin film you can see through.
-3. Cover and let rise at 26°C for 60–90 min, until doubled. Roll 1.5 cm thick and cut 8 cm rings with 3 cm holes. Cover and let rise at 26°C for 30–45 min. Tip: Puffy rings are ready when a light poke springs back slowly.
-4. Heat 5 cm neutral oil to 175–180°C. Fry 60–90 sec per side until deep gold and crisp. Drain on a rack for 1 min. Tip: Fry in small batches and bring oil back to 175–180°C between batches.
-5. Whisk 240 g icing sugar, 45 g milk and 5 g vanilla extract for a glassy glaze. Dip warm tops in it, or roll warm rings in 150 g sugar mixed with 5 g ground cinnamon for a fragrant crunch. Inside, the crumb is airy and buttery.`;
+const recipe = `Brown Butter Maple & Toasted Pecan Donuts
+1. Cook 80 g unsalted butter until amber and nutty; cool until soft. Mix 1000 g high-protein bread flour, 500 g milk and 3 eggs (~150 g shelled). Cover and rest 20 min at 22°C.
+2. Add 12 g instant yeast, 110 g sugar and 17 g fine salt. At 22°C, knead 5 min; add butter in bits; knead 8–12 min more. Tip: For a soft, airy crumb, knead till a scrap stretches to a clear film.
+3. Cover and rise at 26°C for 60–90 min, until doubled. Roll 1.5 cm thick; cut 8 cm rings with 3 cm holes. Cover and rise at 26°C for 30–45 min. Tip: Puffy rings are ready when a light poke springs back slowly.
+4. Heat 5 cm neutral oil to 175–180°C. Fry 60–90 sec per side for a crisp deep-gold shell. Drain on a rack. Tip: Fry small batches; reheat oil to 175–180°C between batches.
+5. Whisk 200 g icing sugar, 60 g pure maple syrup and 15 g warm milk until glossy. Dip warm tops; shower with 80 g toasted chopped pecans. Or roll warm rings in 150 g sugar with a pinch of flaky salt.`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || '/output';
 mkdirSync(outDir, { recursive: true });
